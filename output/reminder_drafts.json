@@ -2,30 +2,20 @@
     {
         "invoice_id": "INV-101",
         "customer_name": "Rahul Enterprises",
-        "customer_email": "rahul@example.com",
+        "customer_email": "billing@rahul-enterprises.example.com",
         "email_subject": "Payment Reminder - Invoice INV-101",
-        "email_body": "Dear Rahul Enterprises,\n\nThis is a friendly reminder that invoice INV-101\nfor INR 5,000.00 was due on 2026-12-05.\n\nThe invoice is currently overdue by 6 days.\n\nKindly arrange payment at your earliest convenience.\n\nIf the payment has already been made, please disregard\nthis reminder.\n\nThank you for your cooperation.\n\nRegards,\nAccounts Team",
-        "days_overdue": 6,
+        "email_body": "Dear Rahul Enterprises,\n\nThis is a friendly reminder that invoice INV-101\nfor INR 5,000.00 was due on 2026-12-05.\n\nThe invoice is currently overdue by 7 days.\n\nKindly arrange payment at your earliest convenience.\n\nIf the payment has already been made, please disregard\nthis reminder.\n\nThank you for your cooperation.\n\nRegards,\nAccounts Team",
+        "days_overdue": 7,
         "reminder_status": "PENDING_APPROVAL",
         "external_action": false
     },
     {
         "invoice_id": "INV-104",
         "customer_name": "Nova Technologies",
-        "customer_email": "nova@example.com",
+        "customer_email": "ap@nova-tech.example.com",
         "email_subject": "Payment Reminder - Invoice INV-104",
-        "email_body": "Dear Nova Technologies,\n\nThis is a friendly reminder that invoice INV-104\nfor INR 12,000.00 was due on 2026-12-08.\n\nThe invoice is currently overdue by 3 days.\n\nKindly arrange payment at your earliest convenience.\n\nIf the payment has already been made, please disregard\nthis reminder.\n\nThank you for your cooperation.\n\nRegards,\nAccounts Team",
-        "days_overdue": 3,
-        "reminder_status": "REJECTED",
-        "external_action": false
-    },
-    {
-        "invoice_id": "INV-101",
-        "customer_name": "Rahul Enterprises",
-        "customer_email": "rahulsharma1234@gamil.com",
-        "email_subject": "Payment Reminder - Invoice INV-101",
-        "email_body": "Dear Rahul Enterprises,\n\nThis is a friendly reminder that invoice INV-101\nfor INR 5,000.00 was due on 2026-12-05.\n\nThe invoice is currently overdue by 7 days.\n\nKindly arrange payment at your earliest convenience.\n\nIf the payment has already been made, please disregard\nthis reminder.\n\nThank you for your cooperation.\n\nRegards,\nAccounts Team",
-        "days_overdue": 7,
+        "email_body": "Dear Nova Technologies,\n\nThis is a friendly reminder that invoice INV-104\nfor INR 12,000.00 was due on 2026-12-08.\n\nThe invoice is currently overdue by 4 days.\n\nKindly arrange payment at your earliest convenience.\n\nIf the payment has already been made, please disregard\nthis reminder.\n\nThank you for your cooperation.\n\nRegards,\nAccounts Team",
+        "days_overdue": 4,
         "reminder_status": "PENDING_APPROVAL",
         "external_action": false
     }

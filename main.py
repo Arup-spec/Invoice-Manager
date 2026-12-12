@@ -1,13 +1,16 @@
-
-import json
-import os
 from datetime import date
 
-from validator import validate_invoice
+from logger import log_event
+from mock_service import mock_email_service
 from overdue_checker import check_overdue
 from reminder_generator import generate_reminder
-from mock_service import mock_email_service
-from logger import log_event
+from storage import (
+    SupabaseStorageBackend,
+    atomic_read_json,
+    atomic_write_json,
+    resolve_supabase_credentials,
+)
+from validator import validate_invoice
 
 
 # ==============================
@@ -24,29 +27,23 @@ PROCESSED_FILE = "output/processed_invoice_ids.json"
 # ==============================
 
 def load_json(file_path, default):
-
-    if os.path.exists(file_path):
-
-        try:
-            with open(file_path, "r", encoding="utf-8") as file:
-                return json.load(file)
-
-        except json.JSONDecodeError:
-            print(f"Warning: {file_path} is corrupted.")
-            return default
-
-    return default
+    return atomic_read_json(file_path, default)
 
 
 def save_json(file_path, data):
+    atomic_write_json(file_path, data)
 
-    directory = os.path.dirname(file_path)
 
-    if directory:
-        os.makedirs(directory, exist_ok=True)
-
-    with open(file_path, "w", encoding="utf-8") as file:
-        json.dump(data, file, indent=4)
+def _use_supabase_backend():
+    if (
+        INVOICE_FILE == "data/invoices.json"
+        and DRAFT_FILE == "output/reminder_drafts.json"
+        and PROCESSED_FILE == "output/processed_invoice_ids.json"
+    ):
+        url, key = resolve_supabase_credentials()
+        if url and key:
+            return SupabaseStorageBackend(url, key)
+    return None
 
 
 # ==============================
@@ -59,16 +56,25 @@ def run_workflow():
     print("     INVOICE REMINDER AUTOMATION SYSTEM")
     print("=" * 45)
 
-    # Load invoice data
-    invoices = load_json(INVOICE_FILE, [])
+    backend = _use_supabase_backend()
 
-    # Load existing reminder drafts
-    drafts = load_json(DRAFT_FILE, [])
-
-    # Load previously processed invoice IDs
-    processed_ids = load_json(PROCESSED_FILE, [])
+    if backend is not None:
+        invoices = backend.get_invoices()
+        drafts = backend.get_drafts()
+        processed_ids = backend.get_processed_ids()
+    else:
+        invoices = load_json(INVOICE_FILE, [])
+        if not isinstance(invoices, list):
+            invoices = []
+        drafts = load_json(DRAFT_FILE, [])
+        if not isinstance(drafts, list):
+            drafts = []
+        processed_ids = load_json(PROCESSED_FILE, [])
+        if not isinstance(processed_ids, list):
+            processed_ids = []
 
     processed_set = set(processed_ids)
+    draft_ids = {d.get("invoice_id") for d in drafts if isinstance(d, dict)}
 
     current_date = date.today()
 
@@ -81,7 +87,11 @@ def run_workflow():
 
     for invoice in invoices:
 
-        invoice_id = invoice.get("invoice_id", "UNKNOWN")
+        invoice_id = (
+            invoice.get("invoice_id", "UNKNOWN")
+            if isinstance(invoice, dict)
+            else "UNKNOWN"
+        )
 
         print("\n" + "-" * 45)
         print(f"Processing Invoice: {invoice_id}")
@@ -169,9 +179,6 @@ def run_workflow():
 
         # STEP 6: MOCK SERVICE WITH BOUNDED RETRIES
 
-        # Simulate two temporary failures for INV-104.
-        # All other invoices use the normal service.
-
         fail_attempts = 2 if invoice_id == "INV-104" else 0
 
         service_result = mock_email_service(
@@ -179,9 +186,7 @@ def run_workflow():
             fail_attempts=fail_attempts
         )
 
-        # Handle service failure
-
-        if not service_result["success"]:
+        if not service_result.get("success", False):
 
             print("\nMock service failed after retries.")
 
@@ -190,8 +195,8 @@ def run_workflow():
                 "FAILED",
                 "MOCK_SERVICE_FAILURE",
                 {
-                    "attempts": service_result["attempts"],
-                    "message": service_result["message"]
+                    "attempts": service_result.get("attempts"),
+                    "message": service_result.get("message")
                 }
             )
 
@@ -199,31 +204,35 @@ def run_workflow():
 
         print("\nMock service completed successfully.")
 
-        # STEP 7: SAVE REMINDER DRAFT
+        # STEP 7: SAVE REMINDER DRAFT (replace existing draft for same ID if any)
 
-        drafts.append(reminder)
-
-        save_json(
-            DRAFT_FILE,
-            drafts
-        )
+        if invoice_id in draft_ids:
+            drafts = [
+                reminder if (isinstance(d, dict) and d.get("invoice_id") == invoice_id) else d
+                for d in drafts
+            ]
+        else:
+            drafts.append(reminder)
+            draft_ids.add(invoice_id)
 
         processed_set.add(invoice_id)
+        if invoice_id not in processed_ids:
+            processed_ids.append(invoice_id)
 
-        processed_ids.append(invoice_id)
-
-        save_json(
-            PROCESSED_FILE,
-            processed_ids
-        )
+        if backend is not None:
+            backend.save_drafts(drafts)
+            backend.save_processed_ids(processed_ids)
+        else:
+            save_json(DRAFT_FILE, drafts)
+            save_json(PROCESSED_FILE, processed_ids)
 
         log_event(
             invoice_id,
             "SUCCESS",
             "REMINDER_DRAFT_CREATED",
             {
-                "attempts": service_result["attempts"],
-                "message": service_result["message"]
+                "attempts": service_result.get("attempts"),
+                "message": service_result.get("message")
             }
         )
 
@@ -267,7 +276,6 @@ def run_workflow():
             )
 
             print("\nReminder approved.")
-
             print("No real email was sent.")
 
         else:
@@ -282,12 +290,10 @@ def run_workflow():
 
             print("\nReminder rejected.")
 
-        # SAVE UPDATED APPROVAL STATUS
-
-        save_json(
-            DRAFT_FILE,
-            drafts
-        )
+        if backend is not None:
+            backend.save_drafts(drafts)
+        else:
+            save_json(DRAFT_FILE, drafts)
 
     # ==============================
     # WORKFLOW SUMMARY
@@ -298,17 +304,16 @@ def run_workflow():
     print("=" * 45)
 
     print(f"Total Invoices: {len(invoices)}")
-
     print(f"Total Reminder Drafts: {len(drafts)}")
 
-    print("Execution Logs: output/execution_log.json")
-
-    print("Reminder Drafts: output/reminder_drafts.json")
-
-    print("Processed IDs: output/processed_invoice_ids.json")
+    if backend is not None:
+        print(f"Storage Backend: {backend.name}")
+    else:
+        print("Execution Logs: output/execution_log.json")
+        print("Reminder Drafts: output/reminder_drafts.json")
+        print("Processed IDs: output/processed_invoice_ids.json")
 
     print("\nAll external actions remain disabled.")
-
     print("=" * 45)
 
 
@@ -317,5 +322,4 @@ def run_workflow():
 # ==============================
 
 if __name__ == "__main__":
-
     run_workflow()

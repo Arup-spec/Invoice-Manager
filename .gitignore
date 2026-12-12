@@ -5,6 +5,11 @@ __pycache__/
 venv/
 ENV/
 .env
+.streamlit/secrets.toml
+*.bak
+*.corrupt
+*.lock
+*.tmp
 .pytest_cache/
 .DS_Store
 Thumbs.db
