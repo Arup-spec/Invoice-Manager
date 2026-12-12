@@ -1,0 +1,1046 @@
+[
+    {
+        "timestamp": "2026-12-11T19:57:33.834257",
+        "invoice_id": "INV-101",
+        "status": "SUCCESS",
+        "action": "REMINDER_DRAFT_CREATED",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:16:22.454723",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:16:22.463634",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:16:22.472944",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:16:22.483521",
+        "invoice_id": "INV-104",
+        "status": "SUCCESS",
+        "action": "REMINDER_DRAFT_CREATED",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:42:45.716391",
+        "invoice_id": "INV-104",
+        "status": "REJECTED",
+        "action": "HUMAN_APPROVAL_DENIED",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:42:45.730633",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-11T20:43:24.375078",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:43:24.392125",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:43:24.402786",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:43:24.413342",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:43:24.425077",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-11T20:43:31.376905",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:43:31.392077",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:43:31.403895",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:43:31.417069",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:43:31.433992",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-11T20:48:13.671113",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:48:13.672751",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:48:13.682190",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:48:13.691114",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:48:13.700772",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-11T20:48:17.957772",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:48:17.959828",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:48:17.974857",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:48:17.987023",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-11T20:48:18.000843",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:56:57.003985",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:56:57.006053",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:56:57.015159",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:56:57.024769",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:56:57.034306",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:56:59.651086",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:56:59.652994",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:56:59.662711",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:56:59.672675",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:56:59.681485",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:57:02.479775",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:02.481653",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:02.491529",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:02.501428",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:02.509988",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.030077",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.032615",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.043073",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.052352",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.061137",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.273844",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.275688",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.285464",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.296071",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.305997",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.431277",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.442131",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.452937",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.463436",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:03.473384",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:57:47.238802",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:47.241640",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:47.255851",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:47.268594",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:47.281814",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.426021",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.428483",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.439101",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.451256",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.463588",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.710102",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.713900",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.727899",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.744058",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.761184",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.830517",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.847345",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.859056",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.871042",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T00:57:48.881366",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T01:04:14.584684",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T01:04:14.588087",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T01:04:14.602860",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T01:04:14.612572",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T01:04:14.623851",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T01:13:24.490187",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T01:13:24.494605",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T01:13:24.507581",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T01:13:24.525083",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T01:13:24.541242",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T09:12:51.894593",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T09:12:51.899214",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T09:12:51.918623",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T09:12:51.933054",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T09:12:51.949899",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T16:23:17.279293",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:23:17.281698",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:23:17.292447",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:23:17.302787",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:23:17.312808",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T16:23:17.322640",
+        "invoice_id": "205",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:23:19.724224",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:23:19.726780",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:23:19.737930",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:23:19.748799",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:23:19.758402",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T16:23:19.769082",
+        "invoice_id": "205",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:26:11.755364",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:26:11.759359",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:26:11.772034",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:26:11.783256",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:26:11.795610",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T16:26:11.808108",
+        "invoice_id": "205",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:30:11.722439",
+        "invoice_id": "INV-101",
+        "status": "UPDATED",
+        "action": "INVOICE_EDITED",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:30:19.518578",
+        "invoice_id": "INV-101",
+        "status": "UPDATED",
+        "action": "INVOICE_EDITED",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:04.761126",
+        "invoice_id": "INV-102",
+        "status": "UPDATED",
+        "action": "INVOICE_EDITED",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:22.946826",
+        "invoice_id": "INV-101",
+        "status": "SUCCESS",
+        "action": "REMINDER_DRAFT_CREATED",
+        "details": {
+            "attempts": 1,
+            "message": "Service recovered successfully"
+        }
+    },
+    {
+        "timestamp": "2026-12-12T16:31:22.949268",
+        "invoice_id": "INV-101",
+        "status": "PENDING",
+        "action": "HUMAN_APPROVAL_PENDING",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:22.959743",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:22.970503",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:22.981624",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:22.992093",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T16:31:23.004170",
+        "invoice_id": "205",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.353058",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.355781",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.367212",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.378413",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.389873",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.400636",
+        "invoice_id": "205",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.639961",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.642589",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.653547",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.664725",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.675514",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T16:31:24.685578",
+        "invoice_id": "205",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:25.366425",
+        "invoice_id": "INV-101",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:25.369228",
+        "invoice_id": "INV-102",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:25.380839",
+        "invoice_id": "INV-103",
+        "status": "SKIPPED",
+        "action": "INVOICE_PAID",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:25.392371",
+        "invoice_id": "INV-104",
+        "status": "SKIPPED",
+        "action": "DUPLICATE_EVENT",
+        "details": null
+    },
+    {
+        "timestamp": "2026-12-12T16:31:25.404201",
+        "invoice_id": "INV-105",
+        "status": "INVALID",
+        "action": "VALIDATION_REJECTED",
+        "details": [
+            "Invalid customer email",
+            "Invoice amount must be greater than zero"
+        ]
+    },
+    {
+        "timestamp": "2026-12-12T16:31:25.414321",
+        "invoice_id": "205",
+        "status": "SKIPPED",
+        "action": "NOT_OVERDUE",
+        "details": null
+    }
+]
