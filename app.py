@@ -1,11 +1,40 @@
 import calendar
 import html
+import importlib
 import json
 import os
 import subprocess
 import sys
 from datetime import date, timedelta
 from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+_BASE_DIR_STR = str(BASE_DIR)
+if sys.path[:1] != [_BASE_DIR_STR]:
+    if _BASE_DIR_STR in sys.path:
+        sys.path.remove(_BASE_DIR_STR)
+    sys.path.insert(0, _BASE_DIR_STR)
+
+
+def _ensure_local_module(module_name: str, required_attrs: tuple[str, ...] = ()):
+    """Guard against third-party module shadowing or stale Streamlit hot-reload caches."""
+    expected_path = (BASE_DIR / f"{module_name}.py").resolve()
+    mod = sys.modules.get(module_name)
+    if mod is not None:
+        mod_file = getattr(mod, "__file__", None)
+        if not mod_file or Path(mod_file).resolve() != expected_path:
+            del sys.modules[module_name]
+            mod = None
+        elif any(not hasattr(mod, attr) for attr in required_attrs):
+            return importlib.reload(mod)
+    if mod is None:
+        return importlib.import_module(module_name)
+    return mod
+
+
+_ensure_local_module("logger", ("log_event",))
+_ensure_local_module("storage", ("get_storage", "export_backup_bundle", "restore_backup_bundle"))
+_ensure_local_module("validator", ("validate_invoice", "validate_recurring_schedule"))
 
 import pandas as pd
 import streamlit as st
@@ -33,7 +62,6 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 OUTPUT_DIR = BASE_DIR / "output"
 LOG_FILE = OUTPUT_DIR / "execution_log.json"

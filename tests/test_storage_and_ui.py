@@ -322,6 +322,17 @@ class AppEndToEndUITests(unittest.TestCase):
                     [b for b in at.button if b.key == "overview_run_btn"][0].click().run()
                 self.assertTrue(any("timed out" in e.value.lower() for e in at.error))
 
+    def test_app_recovers_from_shadowed_validator_module(self):
+        import types
+
+        fake_validator = types.ModuleType("validator")
+        fake_validator.__file__ = "/tmp/site-packages/validator.py"
+        with patch.dict(sys.modules, {"validator": fake_validator}):
+            at = AppTest.from_file("app.py", default_timeout=20)
+            at.run()
+            self.assertFalse(at.exception)
+            self.assertTrue(hasattr(sys.modules["validator"], "validate_recurring_schedule"))
+
 
 if __name__ == "__main__":
     unittest.main()

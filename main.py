@@ -1,4 +1,12 @@
+import sys
 from datetime import date
+from pathlib import Path
+
+_BASE_DIR_STR = str(Path(__file__).resolve().parent)
+if sys.path[:1] != [_BASE_DIR_STR]:
+    if _BASE_DIR_STR in sys.path:
+        sys.path.remove(_BASE_DIR_STR)
+    sys.path.insert(0, _BASE_DIR_STR)
 
 from logger import log_event
 from mock_service import mock_email_service
