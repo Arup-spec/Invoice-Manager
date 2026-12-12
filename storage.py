@@ -23,12 +23,28 @@ DEFAULT_OUTPUT_DIR = BASE_DIR / "output"
 
 MAX_LOG_ENTRIES = 1000
 _PROCESS_LOCK = threading.RLock()
+_THREAD_LOCKS = threading.local()
 
 
 @contextmanager
 def file_lock(lock_path: Path, timeout: float = 10.0):
-    """Acquire an in-process RLock and a cross-process lock file."""
+    """Acquire a re-entrant thread lock and a cross-process lock file."""
     lock_path.parent.mkdir(parents=True, exist_ok=True)
+    resolved = str(lock_path.resolve())
+    held: dict[str, int] = getattr(_THREAD_LOCKS, "held", None)
+    if held is None:
+        held = {}
+        _THREAD_LOCKS.held = held
+
+    # Re-entrant within the same thread: don't re-create our own O_EXCL lock file
+    if held.get(resolved, 0) > 0:
+        held[resolved] += 1
+        try:
+            yield
+        finally:
+            held[resolved] -= 1
+        return
+
     deadline = time.monotonic() + timeout
     fd = None
     with _PROCESS_LOCK:
@@ -48,9 +64,13 @@ def file_lock(lock_path: Path, timeout: float = 10.0):
                 if time.monotonic() >= deadline:
                     raise TimeoutError(f"Could not acquire storage lock: {lock_path}")
                 time.sleep(0.02)
+        held[resolved] = 1
         try:
             yield
         finally:
+            held[resolved] -= 1
+            if held[resolved] <= 0:
+                held.pop(resolved, None)
             if fd is not None:
                 try:
                     os.close(fd)
